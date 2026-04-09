@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workouts — IRONPEAK GYM</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">IRON<span>PEAK</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="workouts.html" class="active">Workouts</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="membership.html" class="btn-signup">Sign Up</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HEADER ========== -->
+  <section class="page-hero">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <span class="section-tag light">Train Smart</span>
+      <h1>Find Your <span>Workout</span></h1>
+      <p>Structured programs for every level — from first-timers to elite athletes.</p>
+    </div>
+  </section>
+
+  <!-- ========== WORKOUT PLANS ========== -->
+  <section class="workouts-section">
+    <div class="container">
+
+      <!-- BEGINNER -->
+      <div class="workout-level">
+        <div class="level-header beginner">
+          <div class="level-badge"><i class="fa-solid fa-seedling"></i></div>
+          <div>
+            <h2>Beginner</h2>
+            <p>New to training? Build your foundation safely and effectively.</p>
+          </div>
+        </div>
+        <div class="exercise-grid">
+          <div class="exercise-card">
+            <span class="exercise-num">01</span>
+            <h4>Bodyweight Squats</h4>
+            <p>3 sets × 12 reps</p>
+            <span class="exercise-tag">Legs</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">02</span>
+            <h4>Push-Ups</h4>
+            <p>3 sets × 10 reps</p>
+            <span class="exercise-tag">Chest</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">03</span>
+            <h4>Plank Hold</h4>
+            <p>3 sets × 30 seconds</p>
+            <span class="exercise-tag">Core</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">04</span>
+            <h4>Dumbbell Rows</h4>
+            <p>3 sets × 10 reps each</p>
+            <span class="exercise-tag">Back</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">05</span>
+            <h4>Glute Bridges</h4>
+            <p>3 sets × 15 reps</p>
+            <span class="exercise-tag">Glutes</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">06</span>
+            <h4>Walking (30 min)</h4>
+            <p>Steady pace cardio</p>
+            <span class="exercise-tag">Cardio</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERMEDIATE -->
+      <div class="workout-level">
+        <div class="level-header intermediate">
+          <div class="level-badge"><i class="fa-solid fa-bolt"></i></div>
+          <div>
+            <h2>Intermediate</h2>
+            <p>Ready to level up? Increase intensity and start building serious strength.</p>
+          </div>
+        </div>
+        <div class="exercise-grid">
+          <div class="exercise-card">
+            <span class="exercise-num">01</span>
+            <h4>Barbell Squats</h4>
+            <p>4 sets × 10 reps</p>
+            <span class="exercise-tag">Legs</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">02</span>
+            <h4>Bench Press</h4>
+            <p>4 sets × 8 reps</p>
+            <span class="exercise-tag">Chest</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">03</span>
+            <h4>Pull-Ups</h4>
+            <p>3 sets × 8 reps</p>
+            <span class="exercise-tag">Back</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">04</span>
+            <h4>Shoulder Press</h4>
+            <p>3 sets × 10 reps</p>
+            <span class="exercise-tag">Shoulders</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">05</span>
+            <h4>Romanian Deadlift</h4>
+            <p>3 sets × 10 reps</p>
+            <span class="exercise-tag">Hamstrings</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">06</span>
+            <h4>HIIT Cardio (20 min)</h4>
+            <p>High intensity intervals</p>
+            <span class="exercise-tag">Cardio</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ADVANCED -->
+      <div class="workout-level">
+        <div class="level-header advanced">
+          <div class="level-badge"><i class="fa-solid fa-fire"></i></div>
+          <div>
+            <h2>Advanced</h2>
+            <p>For elite athletes pushing the boundaries of performance and strength.</p>
+          </div>
+        </div>
+        <div class="exercise-grid">
+          <div class="exercise-card">
+            <span class="exercise-num">01</span>
+            <h4>Deadlifts</h4>
+            <p>5 sets × 5 reps (heavy)</p>
+            <span class="exercise-tag">Full Body</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">02</span>
+            <h4>Weighted Pull-Ups</h4>
+            <p>4 sets × 6 reps</p>
+            <span class="exercise-tag">Back</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">03</span>
+            <h4>Incline Bench Press</h4>
+            <p>4 sets × 6 reps (heavy)</p>
+            <span class="exercise-tag">Chest</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">04</span>
+            <h4>Front Squats</h4>
+            <p>4 sets × 5 reps</p>
+            <span class="exercise-tag">Legs</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">05</span>
+            <h4>Muscle-Ups</h4>
+            <p>3 sets × max reps</p>
+            <span class="exercise-tag">Upper Body</span>
+          </div>
+          <div class="exercise-card">
+            <span class="exercise-num">06</span>
+            <h4>Sprint Intervals</h4>
+            <p>10 × 100m sprints</p>
+            <span class="exercise-tag">Speed</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== NUTRITION TIPS ========== -->
+  <section class="nutrition">
+    <div class="container">
+      <span class="section-tag light">Eat Right</span>
+      <h2 class="section-title light">Fuel Your Performance</h2>
+      <p class="nutrition-intro">Training is only half the battle. What you eat determines how fast you recover and how strong you grow.</p>
+      <div class="nutrition-grid">
+        <div class="nutrition-card">
+          <div class="nutrition-icon"><i class="fa-solid fa-egg"></i></div>
+          <h4>Prioritize Protein</h4>
+          <p>Aim for 0.7–1g of protein per pound of bodyweight. Think chicken, eggs, fish, legumes, and Greek yogurt.</p>
+        </div>
+        <div class="nutrition-card">
+          <div class="nutrition-icon"><i class="fa-solid fa-droplet"></i></div>
+          <h4>Stay Hydrated</h4>
+          <p>Drink at least 8 glasses of water daily. During intense workouts, add electrolytes to replenish minerals.</p>
+        </div>
+        <div class="nutrition-card">
+          <div class="nutrition-icon"><i class="fa-solid fa-wheat-awn"></i></div>
+          <h4>Complex Carbs Are Key</h4>
+          <p>Fuel workouts with oats, sweet potatoes, brown rice, and whole grains. Avoid simple sugars pre-workout.</p>
+        </div>
+        <div class="nutrition-card">
+          <div class="nutrition-icon"><i class="fa-solid fa-clock"></i></div>
+          <h4>Time Your Meals</h4>
+          <p>Eat a protein-rich meal within 45 minutes post-workout. Have a light carb snack 1 hour before training.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">IRON<span>PEAK</span></a>
+          <p>Your journey to a stronger, healthier you starts here. Join us and never look back.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="workouts.html">Workouts</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+          <p class="footer-contact-info"><i class="fa-solid fa-phone"></i> +1 (800) 476-6732</p>
+          <p class="footer-contact-info"><i class="fa-solid fa-envelope"></i> hello@ironpeak.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 IronPeak Gym. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
